@@ -26,7 +26,7 @@ python manage.py migrate
 `catalogue` app contains intial data to be loaded as [fixtures](https://docs.djangoproject.com/en/2.0/howto/initial-data/).
 
 ```
-python manage.py loaddata
+python manage.py loaddata initial_data.json
 ```
 
 ### Create a user for Django Admin
